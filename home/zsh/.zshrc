@@ -40,3 +40,11 @@ source "$ZCONFDIR/core/widgets.zsh"
 source "$ZCONFDIR/keybindings.zsh"
 
 source "$ZCONFDIR/tools/micromamba.zsh"
+
+# pnpm
+export PNPM_HOME='/home/ayush/.local/share/pnpm'
+case ":$PATH:" in
+  ":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end
